@@ -1,0 +1,19 @@
+{
+  "site": "yoganewvision",
+  "originalUrl": "https://yoganewvision.com",
+  "originalDomain": "yoganewvision.com",
+  "siteType": "multi-page",
+  "industry": "yoga-teacher-training-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "pages": ["/", "/trainings", "/about", "/contact"],
+  "fonts": { "logoFont": "Poppins", "allowed": ["Poppins"], "maxFamilies": 1 },
+  "colours": { "brand": ["#3D3D3D", "#B78833"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": false, "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#101 Luxury Editorial", "supporting": ["#40 Glass + 3D Hybrid"], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"] },
+  "notes": ["Logo wordmark is a geometric sans; Poppins chosen (already loaded by original site, avoids overused Montserrat)."]
+}
